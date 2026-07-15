@@ -1,0 +1,7 @@
+- [x] Update `namespace` and `applicationId` in `app/build.gradle.kts`
+- [x] Update package name in `README.md`
+- [x] Remove "Buy me a coffee" from `README.md`
+- [x] Add placeholders for screenshots in `README.md`
+- [x] Clean up temporary `screenshots/` directory
+- [x] Rename project to `Developer Verifier placeholder` in `settings.gradle.kts`
+- [ ] Verify build and package name change
